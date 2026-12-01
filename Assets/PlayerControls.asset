@@ -26,6 +26,15 @@ MonoBehaviour:
       m_SingletonActionBindings: []
       m_Flags: 0
       m_Priority: 0
+    - m_Name: Pulse
+      m_Type: 1
+      m_ExpectedControlType:
+      m_Id: 877a0e51-d8ff-48a1-9add-f77e00b4d701
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+      m_Priority: 0
     m_Bindings:
     - m_Name: 2DVector
       m_Id: 89473eb1-120c-494f-9ff8-b17112701735
@@ -114,6 +123,22 @@ MonoBehaviour:
       m_Processors:
       m_Groups:
       m_Action: Move
+      m_Flags: 0
+    - m_Name:
+      m_Id: cc96138f-d9b2-4099-a86e-a10776f6913c
+      m_Path: <Keyboard>/e
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: Pulse
+      m_Flags: 0
+    - m_Name:
+      m_Id: c09c29f6-9484-45e1-8ddd-9179f2f8359e
+      m_Path: <Gamepad>/buttonWest
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: Pulse
       m_Flags: 0
   m_ControlSchemes: []
   m_IsProjectWide: 0

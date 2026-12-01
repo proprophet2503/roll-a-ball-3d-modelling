@@ -8,16 +8,16 @@ Game 3D berbasis [tutorial Roll-a-Ball Unity](https://learn.unity.com/course/rol
 
 ![Arena Roll a Ball dengan pickup kuning dan musuh merah](screenshots/01-arena.png)
 
-**Bola bergerak di arena**
+**Prism Pulse saat diaktifkan**
 
-![Bola bergerak di arena dengan kamera pengikut](screenshots/02-pergerakan.png)
+![Gelombang Prism Pulse saat diaktifkan di arena](screenshots/02-pergerakan.png)
 
 ## Menjalankan proyek
 
 1. Clone repositori ini atau unduh sebagai ZIP, lalu buka foldernya melalui **Unity Hub → Add project from disk**.
 2. Gunakan **Unity 6000.6.0f1**. Tunggu Package Manager menyelesaikan instalasi paket saat proyek pertama kali dibuka.
 3. Buka `Assets/Scenes/RollABall.unity`, lalu tekan **Play**. Scene juga sudah terdaftar di Build Settings.
-4. Gunakan **WASD** atau **tombol panah** untuk menggerakkan bola. Kontrol juga menyediakan binding untuk **left stick gamepad**.
+4. Gunakan **WASD** atau **tombol panah** untuk menggerakkan bola. Tekan **E** untuk Prism Pulse. Kontrol juga menyediakan binding **left stick** dan **tombol barat** pada gamepad.
 5. Setelah menang atau kalah, hentikan dan mulai lagi Play mode untuk memainkan ronde baru.
 
 ## Cara bermain dan modifikasi
@@ -26,8 +26,9 @@ Game 3D berbasis [tutorial Roll-a-Ball Unity](https://learn.unity.com/course/rol
 - Pickup abu-abu belum dapat diambil sampai tiba urutannya. Kumpulkan seluruh 12 pickup untuk menang.
 - Hindari musuh merah. Jika musuh menyentuh bola, permainan berakhir dengan pesan kalah.
 - Kubus rintangan dinamis dapat didorong; tembok dan ramp membentuk arena.
+- **Prism Pulse:** tekan **E** untuk mengeluarkan gelombang dengan radius 4 unit yang menghentikan musuh selama 2,5 detik. Mulai dengan satu charge; setiap tiga pickup menambah satu charge, maksimal tiga. Pulse tetap memakai charge jika musuh berada di luar jangkauan.
 
-**Modifikasi di luar tutorial:** pickup berurutan dengan penanda warna untuk target aktif. Aturan ini mengubah rute yang harus dipilih pemain, bukan menambah restart, lompatan, speed boost, audio, atau perubahan arena prosedural.
+**Modifikasi di luar tutorial:** pickup berurutan dengan penanda warna untuk target aktif, serta Prism Pulse yang menyediakan pilihan defensif terbatas. Pemain perlu memilih rute dan waktu penggunaan charge dengan cermat.
 
 ## Penerapan tutorial
 
@@ -38,7 +39,7 @@ Game 3D berbasis [tutorial Roll-a-Ball Unity](https://learn.unity.com/course/rol
 | Arena | Lantai, dinding, rintangan statis, ramp, dan kotak dinamis dengan prefab. |
 | Pickup | Prefab kubus berputar dengan collider trigger dan penghitung 12 objek. |
 | Antarmuka | Canvas dan TextMeshPro menampilkan jumlah pickup, petunjuk, serta pesan menang/kalah. |
-| Musuh | AI Navigation, NavMeshSurface, NavMeshAgent, dan rintangan dinamis yang dapat mengubah navigasi. |
+| Musuh | AI Navigation, NavMeshSurface, NavMeshAgent, rintangan dinamis, dan efek berhenti sementara dari Prism Pulse. |
 | Build | Scene `RollABall` terdaftar di pengaturan build; build Linux diuji secara lokal. |
 
 ## Struktur proyek
