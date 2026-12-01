@@ -2,6 +2,16 @@
 
 Game 3D berbasis [tutorial Roll-a-Ball Unity](https://learn.unity.com/course/roll-a-ball). Pemain menggerakkan bola untuk mengumpulkan 12 pickup sambil menghindari musuh yang mengejar menggunakan NavMesh.
 
+## Tampilan game
+
+**Arena dan pickup pertama**
+
+![Arena Roll a Ball dengan pickup kuning dan musuh merah](screenshots/01-arena.png)
+
+**Bola bergerak di arena**
+
+![Bola bergerak di arena dengan kamera pengikut](screenshots/02-pergerakan.png)
+
 ## Menjalankan proyek
 
 1. Clone repositori ini atau unduh sebagai ZIP, lalu buka foldernya melalui **Unity Hub → Add project from disk**.
