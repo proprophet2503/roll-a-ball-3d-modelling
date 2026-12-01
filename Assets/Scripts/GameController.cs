@@ -1,14 +1,18 @@
 using UnityEngine;
+using TMPro;
 
 public sealed class GameController : MonoBehaviour
 {
     [SerializeField] private Pickup[] pickups;
+    [SerializeField] private TMP_Text scoreText;
+    [SerializeField] private TMP_Text resultText;
     private int nextPickup;
     private bool lost;
     public bool Finished => lost || nextPickup == pickups.Length;
 
     public void Configure(Pickup[] items) => pickups = items;
-    private void Start() => HighlightNext();
+    public void ConfigureUI(TMP_Text score, TMP_Text result) { scoreText = score; resultText = result; }
+    private void Start() { HighlightNext(); UpdateUI(); }
 
     public void Collect(Pickup pickup)
     {
@@ -16,11 +20,12 @@ public sealed class GameController : MonoBehaviour
         pickup.gameObject.SetActive(false);
         nextPickup++;
         HighlightNext();
+        UpdateUI();
     }
 
     public void Lose()
     {
-        if (!Finished) lost = true;
+        if (!Finished) { lost = true; UpdateUI(); }
     }
 
     private void HighlightNext()
@@ -29,13 +34,9 @@ public sealed class GameController : MonoBehaviour
             pickups[i].SetActiveTarget(i == nextPickup);
     }
 
-    private void OnGUI()
+    private void UpdateUI()
     {
-        GUI.skin.label.fontSize = 24;
-        GUI.skin.label.normal.textColor = Color.white;
-        GUI.Label(new Rect(18, 15, 550, 35), $"Pickups: {nextPickup} / {pickups.Length}");
-        GUI.Label(new Rect(18, 50, 650, 35), "WASD / arrows: roll    Collect the bright pickup first");
-        if (Finished)
-            GUI.Label(new Rect(Screen.width / 2f - 100, 80, 400, 45), lost ? "You lose!" : "You win!");
+        scoreText.text = $"Pickups: {nextPickup} / {pickups.Length}";
+        resultText.text = Finished ? (lost ? "You lose!" : "You win!") : "";
     }
 }

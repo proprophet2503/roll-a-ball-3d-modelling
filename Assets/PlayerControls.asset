@@ -1,0 +1,119 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 39fa3d8997a24136984ca6e2c99902bc, type: 3}
+  m_Name: PlayerControls
+  m_EditorClassIdentifier: Unity.InputSystem::UnityEngine.InputSystem.InputActionAsset
+  m_ActionMaps:
+  - m_Name: Player
+    m_Id: 9ff9d5ed-7573-4944-814f-e481b897db61
+    m_Asset: {fileID: 11400000}
+    m_Actions:
+    - m_Name: Move
+      m_Type: 0
+      m_ExpectedControlType: Vector2
+      m_Id: 1e31b54c-5fdc-4ed7-8d27-86d27d83406b
+      m_Processors:
+      m_Interactions:
+      m_SingletonActionBindings: []
+      m_Flags: 0
+      m_Priority: 0
+    m_Bindings:
+    - m_Name: 2DVector
+      m_Id: 89473eb1-120c-494f-9ff8-b17112701735
+      m_Path: 2DVector
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: Move
+      m_Flags: 4
+    - m_Name: Up
+      m_Id: dea031ba-07e7-4ea1-b7ee-259d06e413fd
+      m_Path: <Keyboard>/w
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: Move
+      m_Flags: 8
+    - m_Name: Down
+      m_Id: 8c27fa56-6c2f-47c0-adc1-72a905e9fcda
+      m_Path: <Keyboard>/s
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: Move
+      m_Flags: 8
+    - m_Name: Left
+      m_Id: 68156faf-afaf-4682-a3a9-e2a3bea91931
+      m_Path: <Keyboard>/a
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: Move
+      m_Flags: 8
+    - m_Name: Right
+      m_Id: dc95dda3-5458-4e3f-aae5-5c8029e36466
+      m_Path: <Keyboard>/d
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: Move
+      m_Flags: 8
+    - m_Name: 2DVector
+      m_Id: f0bb44d5-99cb-4d4c-a42e-25d8ea97a528
+      m_Path: 2DVector
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: Move
+      m_Flags: 4
+    - m_Name: Up
+      m_Id: e66345fc-e356-47d6-8984-4fc22e540ded
+      m_Path: <Keyboard>/upArrow
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: Move
+      m_Flags: 8
+    - m_Name: Down
+      m_Id: a3f40b95-7dea-48d9-b724-0da1eff8e9a1
+      m_Path: <Keyboard>/downArrow
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: Move
+      m_Flags: 8
+    - m_Name: Left
+      m_Id: 1c9b2765-5406-4ce3-8429-88a229f67ed3
+      m_Path: <Keyboard>/leftArrow
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: Move
+      m_Flags: 8
+    - m_Name: Right
+      m_Id: 8124762b-941a-41e8-847c-4c2005422032
+      m_Path: <Keyboard>/rightArrow
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: Move
+      m_Flags: 8
+    - m_Name:
+      m_Id: c5e8e2ed-830c-4150-9ed8-1a8617530a0a
+      m_Path: <Gamepad>/leftStick
+      m_Interactions:
+      m_Processors:
+      m_Groups:
+      m_Action: Move
+      m_Flags: 0
+  m_ControlSchemes: []
+  m_IsProjectWide: 0

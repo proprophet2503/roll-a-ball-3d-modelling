@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.InputSystem;
 
 [RequireComponent(typeof(Rigidbody))]
 public sealed class PlayerController : MonoBehaviour
@@ -10,7 +11,7 @@ public sealed class PlayerController : MonoBehaviour
 
     public void Configure(GameController controller) => game = controller;
     private void Awake() => body = GetComponent<Rigidbody>();
-    private void Update() => movement = new Vector2(Input.GetAxis("Horizontal"), Input.GetAxis("Vertical"));
+    private void OnMove(InputValue value) => movement = value.Get<Vector2>();
     private void FixedUpdate()
     {
         if (!game.Finished) body.AddForce(new Vector3(movement.x, 0f, movement.y) * force);
