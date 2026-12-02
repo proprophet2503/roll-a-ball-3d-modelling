@@ -1,4 +1,4 @@
-# Roll a Ball — 3D Modelling
+# Roll a Ball - 3D Modelling
 
 Game 3D berbasis [tutorial Roll-a-Ball Unity](https://learn.unity.com/course/roll-a-ball). Pemain menggerakkan bola untuk mengumpulkan 12 pickup sambil menghindari musuh yang mengejar menggunakan NavMesh.
 
@@ -44,11 +44,11 @@ Game 3D berbasis [tutorial Roll-a-Ball Unity](https://learn.unity.com/course/rol
 
 ## Struktur proyek
 
-- `Assets/Scenes/` — scene dan data NavMesh.
-- `Assets/Scripts/` — kontrol pemain, kamera, pickup, aturan permainan, musuh, dan pemeriksaan runtime.
-- `Assets/Prefabs/` — prefab pickup dan rintangan dinamis.
-- `Assets/Materials/` — material arena dan objek.
-- `Packages/` — dependensi Unity, termasuk Input System dan AI Navigation.
-- `ProjectSettings/` — versi editor, input aktif, scene build, dan pengaturan proyek.
+- `Assets/Scenes/` - scene dan data NavMesh.
+- `Assets/Scripts/` - kontrol pemain, kamera, pickup, aturan permainan, musuh, dan pemeriksaan runtime.
+- `Assets/Prefabs/` - prefab pickup dan rintangan dinamis.
+- `Assets/Materials/` - material arena dan objek.
+- `Packages/` - dependensi Unity, termasuk Input System dan AI Navigation.
+- `ProjectSettings/` - versi editor, input aktif, scene build, dan pengaturan proyek.
 
 `.gitignore` mengikuti template Unity; folder lokal `Library/`, `Temp/`, dan `Logs/` tidak disertakan dalam repositori.
